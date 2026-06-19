@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+pandas
+pillow
+numpy
+matplotlib
+seaborn
+scikit-learn
+ipykernel
+grad-cam

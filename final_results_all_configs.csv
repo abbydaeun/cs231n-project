@@ -1,0 +1,8 @@
+Configuration,AUROC,Macro F1,Accuracy
+EfficientNet-B4 (baseline),0.9352,0.5819,0.6053
+ViT-B/16 (baseline),0.9702,0.8143,0.7874
+EfficientNet-B4 + calibration,0.9352,0.6503,0.7208
+ViT-B/16 + calibration,0.9702,0.8306,0.8395
+Ensemble (no calibration),0.9733,0.8138,0.7832
+Ensemble + calibration,0.9733,0.8317,0.8426
+Ensemble + TTA + calibration,0.9753,0.8362,0.8482

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.mplconfig/
+.ipynb_checkpoints/
+
+# Large artifacts (download or regenerate locally)
+data/isic2019_images/
+local_checkpoints/
